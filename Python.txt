@@ -1,0 +1,42 @@
+Python
+
+(schedule must watch)
+
+python do 3 pgmg : functional pgmg, object oriented & procedural oriented pgmg
+
+without class & object write is procedural pgm , with like oop concepts write is obect oriented pgm
+
+oops concept use panni python pgm way of writing code namma ctrl vaikiradhukudhan
+
+pure function means oru function nadakura ella changes adhukula irukum outside variables change pannadha no problem
+
+impure function means (pure  fnction opp) outside variables change pannum idhu problem
+
+1 python variable scope & life time : L - Local, E - Enclosing, G - Global Variable, B - Built-in
+
+2 In python we call elif (else if)
+
+3 interview Q : positive & negative(in these only one you show in o/p) number
+
+                   n=(2,-5,6,7,-8,9)
+
+                      for num in n:
+                          if num<0:
+                             continue:
+                          print (num)
+ 
+4 when call a function in code def its only call a function if type def after some write it means function
+
+5 list is mutable [] change pannalam & tuple is inmutable () change panna mudiyadhu
+
+6 count means oru line andha word ethanavadhu position irukudhunu find panradhu (ex:complete word in 3rd) or oru line andha word ethanaa vaati irukunu soluradhu (ex:complete word in 1 time in the line)
+
+7 sets is an inorder and mutable     important index vachi eduka mudiyadhu
+
+8 data store key and value
+
+9 class outside def type panna its call function & inside type panna its call method
+
+10 class method call __init__
+
+11 all method imp call self
